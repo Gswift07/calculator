@@ -1,0 +1,20 @@
+Emulate Docker CLI using podman. Create /etc/containers/nodocker to quiet msg.
+STEP 1/4: FROM python:3.12-slim
+Resolved "python" as an alias (/etc/containers/registries.conf.d/shortnames.conf)
+Trying to pull docker.io/library/python:3.12-slim...
+Getting image source signatures
+Copying blob sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233
+Copying blob sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+Copying blob sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6
+Copying blob sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+Copying config sha256:d497f3e5689c500c07dd6c13dee73cd21ed4da604e09ecd99059843c09ab8cd6
+Writing manifest to image destination
+STEP 2/4: WORKDIR /app
+--> 6081d5739da5
+STEP 3/4: COPY . .
+--> 92a4f630d2ca
+STEP 4/4: CMD ["python3", "batch_runner.py", "data/normal.csv", "results.csv"]
+COMMIT calculator-batch:cw-local
+--> ed6dde7e069f
+Successfully tagged localhost/calculator-batch:cw-local
+ed6dde7e069f3c61611584c7967ee3f55948aa6b640a628f3109cfac138a98b5
