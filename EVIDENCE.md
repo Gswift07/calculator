@@ -16,7 +16,7 @@ submit the final CI run as a separate PDF or screenshot.
 
 ## 1. Starting point and Git review
 
-- Starting commit: [hash before coursework changes]
+- Starting commit: a34f27947ecbbbe7acc06f133073565cc105ff9d
 -Reused lab files, tests and examples: Reused `calculator.py`, `test_calculator.py`, `requirements-dev.txt`, `check.sh`, `ci.yml` from labs. Supplied `batch_runner.py`, `batch_calculator.py` stub.
 - Feature branch and PR: Branch `coursework-batch-processor`; PR URL: `https://github.com/Gswift07/calculator/pull/6`; saved at `evidence/08_pr.png`.
 - Self-review: Checked `git diff main..coursework-batch-processor`. Confirmed only intended scaffold, implementation, tests, and config added; no watcher, pack, logs, or generated CSVs staged. Outcome: clean.
