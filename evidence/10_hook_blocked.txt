@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0
+rootdir: /home/swiftg1/h-drive/calculator
+collected 21 items
+
+test_batch_calculator.py ..............F                                 [ 71%]
+test_calculator.py ......                                                [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_temp_hook_block _____________________________
+
+    def test_temp_hook_block():
+>       assert False
+E       assert False
+
+test_batch_calculator.py:99: AssertionError
+=========================== short test summary info ============================
+FAILED test_batch_calculator.py::test_temp_hook_block - assert False
+========================= 1 failed, 20 passed in 0.13s =========================
