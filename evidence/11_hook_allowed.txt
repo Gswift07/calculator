@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0
+rootdir: /home/swiftg1/h-drive/calculator
+collected 20 items
+
+test_batch_calculator.py ..............                                  [ 70%]
+test_calculator.py ......                                                [100%]
+
+============================== 20 passed in 0.05s ==============================
+[main cc0cbdd] Add repeatable check script and pre-commit hook
+ 3 files changed, 8 insertions(+), 3 deletions(-)
+ create mode 100644 hooks/pre-commit
+ create mode 100644 scripts/check.sh

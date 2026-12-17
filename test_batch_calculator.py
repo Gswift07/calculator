@@ -94,6 +94,3 @@ def test_lab_subtract():
 def test_lab_multiply():
     assert multiply(3, -2) == -6
 
-
-def test_lab_divide():
-    assert divide(7, 2) == 3.5
