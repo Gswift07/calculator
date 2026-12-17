@@ -1,0 +1,15 @@
+.git
+.gitignore
+__pycache__
+.pytest_cache
+.venv
+evidence
+container-output
+results.csv
+mixed-results.csv
+Devops coursework
+watch_deployment.py
+watch_deployment_windows.py
+SHA256SUMS
+calculator-source.zip
+calculator-image.tar

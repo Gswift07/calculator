@@ -1,6 +1,7 @@
-FROM docker.io/library/python:3.11-slim
+FROM python:3.12-slim
+
 WORKDIR /app
-COPY calculator.py .
-COPY math_exam.py .
-COPY exam.uraz .
-CMD ["python", "math_exam.py"]
+
+COPY . .
+
+CMD ["python3", "batch_runner.py", "data/normal.csv", "results.csv"]
