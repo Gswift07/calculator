@@ -13,12 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out the code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
       - name: Set up Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v5
         with:
-          python-version: "3.13"
-      - name: Install the test tools
+          python-version: "3.12"
+      - name: Install test tools
         run: python -m pip install -r requirements-dev.txt
-      - name: Run the tests
-        run: bash ./check.sh
+      - name: Run repeatable check script
+        run: bash scripts/check.sh
